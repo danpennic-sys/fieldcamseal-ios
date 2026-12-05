@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSCameraUsageDescription</key>
+	<string>FieldCamSeal needs the camera to capture field photos with location and bearing stamps.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>FieldCamSeal uses your location to stamp GPS coordinates and altitude on field evidence photos.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>FieldCamSeal saves stamped photos to your library.</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+</dict>
+</plist>
